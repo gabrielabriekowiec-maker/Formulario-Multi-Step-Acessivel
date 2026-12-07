@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compra Confirmada - Formulário Multi-Step Acessível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Etapas do cadastro">
+            <ol class="stepper">
+                <li class="etapa concluida">
+                    <span class="passo">Etapa 1</span>
+                    <strong>Dados Pessoais</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+                <li class="etapa concluida">
+                    <span class="passo">Etapa 2</span>
+                    <strong>Pagamento</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+                <li class="etapa ativa" aria-current="step">
+                    <span class="passo">Etapa 3</span>
+                    <strong>Confirmação</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+            </ol>
+        </nav>
+    </header>
+
+    <main class="grid">
+        <section class="card card-confirmacao" role="status" aria-live="polite" aria-labelledby="titulo-confirmacao">
+            <div class="icone-sucesso" aria-hidden="true">✔</div>
+            <h1 id="titulo-confirmacao">Pedido Confirmado!</h1>
+            <p>Seus dados foram recebidos com sucesso. Enviamos o resumo do seu pedido para o e-mail cadastrado.</p>
+
+            <a href="index.html" class="btn-finalizar btn-voltar">Voltar ao Formulário</a>
+        </section>
+    </main>
+</body>
+</html>
