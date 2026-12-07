@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Multi-Step Acessível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Etapas do cadastro">
+            <ol class="stepper">
+                <li class="etapa concluida">
+                    <span class="passo">Etapa 1</span>
+                    <strong>Dados Pessoais</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+                <li class="etapa ativa" aria-current="step">
+                    <span class="passo">Etapa 2</span>
+                    <strong>Pagamento</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+                <li class="etapa">
+                    <span class="passo">Etapa 3</span>
+                    <strong>Confirmação</strong>
+                    <span class="bolinha" aria-hidden="true"></span>
+                </li>
+            </ol>
+        </nav>
+    </header>
+
+    <main>
+        <form class="grid" action="#" method="post">
+            <fieldset class="card">
+                <legend>Dados Pessoais</legend>
+
+                <label for="nome">Nome Completo</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" name="telefone" id="telefone" placeholder="(00) 00000-0000">
+
+                <hr>
+
+                <label for="data-nascimento">Data de Nascimento</label>
+                <input type="date" name="data-nascimento" id="data-nascimento" required>
+            </fieldset>
+
+            <fieldset class="card">
+                <legend>Endereço de Entrega</legend>
+
+                <label for="cep">CEP</label>
+                <input type="text" name="cep" id="cep" placeholder="00000-000">
+
+                <label for="endereco">Rua e Número</label>
+                <input type="text" name="endereco" id="endereco" placeholder="Ex: Av. Brasil, 1500">
+
+                <hr>
+
+                <label for="estado">Estado</label>
+                <select name="estado" id="estado">
+                    <option value="PR" selected>Paraná (PR)</option>
+                    <option value="SP">São Paulo (SP)</option>
+                    <option value="SC">Santa Catarina (SC)</option>
+                    <option value="RS">Rio Grande do Sul (RS)</option>
+                </select>
+
+                <label for="complemento">Complemento</label>
+                <input type="text" name="complemento" id="complemento" placeholder="Apartamento, bloco, referência...">
+            </fieldset>
+
+            <section class="card resumo" aria-labelledby="titulo-resumo">
+                <h2 id="titulo-resumo">Resumo da Compra</h2>
+
+                <div class="linha-resumo">
+                    <span>Plano Profissional</span>
+                    <span>R$ 99,90</span>
+                </div>
+                <div class="linha-resumo">
+                    <span>Taxa de ativação</span>
+                    <span>R$ 15,00</span>
+                </div>
+                <div class="linha-resumo desconto">
+                    <span>Cupom de boas-vindas</span>
+                    <span>- R$ 15,00</span>
+                </div>
+
+                <hr>
+
+                <div class="linha-resumo">
+                    <span>Subtotal</span>
+                    <span>R$ 114,90</span>
+                </div>
+                <div class="linha-resumo">
+                    <span>Taxas</span>
+                    <span>R$ 0,00</span>
+                </div>
+
+                <hr>
+
+                <div class="linha-resumo total">
+                    <strong>Total</strong>
+                    <strong>R$ 99,90</strong>
+                </div>
+
+                <button type="submit" class="btn-finalizar">Finalizar Compra</button>
+            </section>
+        </form>
+    </main>
+</body>
+</html>
